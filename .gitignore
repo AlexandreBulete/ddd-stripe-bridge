@@ -1,0 +1,9 @@
+/vendor/
+/composer.lock
+/.phpunit.cache/
+/phpunit.xml
+/phpstan.neon
+/.deptrac.cache
+/.pkg-qa.json
+/.pkg-qa.lock
+/_trash/
